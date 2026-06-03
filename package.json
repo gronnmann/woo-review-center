@@ -1,0 +1,22 @@
+{
+    "name": "woo-review-center",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Local dev environment for the WooReviewCenter WordPress plugin.",
+    "scripts": {
+        "env:start": "wp-env start",
+        "env:stop": "wp-env stop",
+        "env:destroy": "wp-env destroy",
+        "env:clean": "wp-env clean all",
+        "env:logs": "wp-env logs",
+        "env:cli": "wp-env run cli wp",
+        "env:seed-products": "wp-env run cli wp post generate --post_type=product --count=5",
+        "lint:php": "find . -type f -name '*.php' ! -path './node_modules/*' ! -path './.wp-env/**/wordpress/*' -print0 | xargs -0 -n1 php -l"
+    },
+    "devDependencies": {
+        "@wordpress/env": "^10.0.0"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}

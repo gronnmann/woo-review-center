@@ -1,0 +1,5 @@
+node_modules/
+.wp-env/wordpress/
+.DS_Store
+*.zip
+dist/
